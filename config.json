@@ -1,0 +1,12 @@
+{
+    "vedio_cateories": {
+        "part": "snippet",
+        "regionCode": "IN"
+    },
+    "vedios": {
+        "part": "snippet, contentDetails, statistics",
+        "chart": "mostPopular",
+        "regionCode": "IN",
+        "maxResults": 50
+    }
+}
